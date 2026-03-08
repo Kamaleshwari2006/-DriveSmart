@@ -1,0 +1,7 @@
+project_id = "fqxfpklxuqbudcbtnvxh"
+
+[functions.driver-monitor]
+verify_jwt = false
+
+[functions.send-sms]
+verify_jwt = false

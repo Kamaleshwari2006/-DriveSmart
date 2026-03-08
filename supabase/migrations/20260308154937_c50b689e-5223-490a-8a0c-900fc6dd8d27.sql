@@ -1,0 +1,2 @@
+ALTER TABLE public.alerts DROP CONSTRAINT IF EXISTS alerts_alert_type_check;
+ALTER TABLE public.alerts ADD CONSTRAINT alerts_alert_type_check CHECK (alert_type IN ('speed', 'temperature', 'battery', 'accident', 'driving_behavior', 'proximity', 'camera'));
